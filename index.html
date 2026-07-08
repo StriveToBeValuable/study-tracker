@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学习打卡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="checkin-box">
+      <h1>学习打卡</h1>
+      <p class="subtitle">每天一点点，成为更闪亮的自己。</p>
+
+      <label for="studyContent">学习内容</label>
+      <input id="studyContent" type="text" placeholder="例如：英语单词、JavaScript 基础">
+
+      <label for="studyMinutes">学习分钟数</label>
+      <input id="studyMinutes" type="number" min="1" placeholder="例如：45">
+
+      <label for="mood">今天的心情</label>
+      <select id="mood">
+        <option value="开心">开心</option>
+        <option value="平静">平静</option>
+        <option value="有点累">有点累</option>
+        <option value="很有成就感">很有成就感</option>
+      </select>
+
+      <button id="checkinButton" type="button">完成今日打卡</button>
+
+      <div id="summary" class="summary" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
